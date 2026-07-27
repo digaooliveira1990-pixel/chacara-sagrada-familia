@@ -801,6 +801,17 @@ style={{ cursor: "pointer" }}
             📱 Falar no WhatsApp
           </a>
         </div>
+        <div className="mt-10 rounded-2xl overflow-hidden shadow-lg">
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d468128.99719091255!2d-46.9609352116544!3d-23.55918316109341!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cfb32da8e87cad%3A0x8630e5e50f2d8111!2sCh%C3%A1cara%20Sagrada%20Fam%C3%ADlia!5e0!3m2!1spt-BR!2sbr!4v1785180101551!5m2!1spt-BR!2sbr"
+    width="100%"
+    height="400"
+    style={{ border: 0 }}
+    loading="lazy"
+    allowFullScreen
+    referrerPolicy="strict-origin-when-cross-origin"
+  ></iframe>
+</div>
       </section>
     </>
   );
