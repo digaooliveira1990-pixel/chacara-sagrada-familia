@@ -161,11 +161,12 @@ const [imagemSelecionada, setImagemSelecionada] = useState<string | null>(null);
 
       <div className="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
         <Image
-          src="/eventos.jpeg"
+          src="/salao2.jpeg"
           alt="Eventos"
           width={500}
           height={300}
           className="w-full h-56 object-cover"
+          unoptimized
         />
 
         <div className="p-6 text-center">
